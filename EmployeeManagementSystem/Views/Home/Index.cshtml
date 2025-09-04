@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container text-center mt-5">
+
+    <!-- Head Section -->
+    <div class="p-5 bg-light rounded shadow">
+        <h1 class="display-4 fw-bold text-primary">
+            Welcome to the Employee Management System
+        </h1>
+        <p class="lead text-secondary mt-3">
+            A smart way to manage employee records, track performance, and simplify administration.
+        </p>
+        <hr class="my-4">
+
+        <!-- Main Action -->
+        <a asp-controller="Employee" asp-action="ViewEmployee" class="btn btn-success btn-lg">
+            👥 View Employees
+        </a>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">👤 Employee Records</h5>
+                    <p class="card-text text-muted">
+                        Store and manage employee details in an organized way.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-success fw-bold">📊 Easy Access</h5>
+                    <p class="card-text text-muted">
+                        Quickly navigate to employee data whenever you need it.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-warning fw-bold">🔒 Secure System</h5>
+                    <p class="card-text text-muted">
+                        Only authorized administrators can view and manage employees.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

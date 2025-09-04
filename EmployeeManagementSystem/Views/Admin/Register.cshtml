@@ -1,0 +1,34 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model EmployeeManagementSystem.Models.AdminUser
+
+<div class="text-center">
+    <h2>Admin Registration</h2>
+
+    <form asp-action="Register" method="post">
+        <div class="form-group">
+            <label asp-for="username"></label>
+            <input asp-for="username" class="form-control" required />
+
+            <label asp-for="password"></label>
+            <input asp-for="password" type="password" class="form-control" required />
+        </div>
+
+        <button type="submit" class="btn btn-success mt-3">Register</button>
+        <a asp-action="Login" class="btn btn-secondary mt-3">Go to Login</a>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="text-danger mt-2">@ViewBag.Error</div>
+        }
+
+        @if (ViewBag.Success != null)
+        {
+            <div class="text-success mt-2">@ViewBag.Success</div>
+        }
+    </form>
+</div>
+

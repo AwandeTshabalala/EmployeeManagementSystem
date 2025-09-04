@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model EmployeeManagementSystem.Models.Employee
+
+<div class="text-center">
+    <h2>Delete Employee</h2>
+
+    <p>Are you sure you want to delete this employee?</p>
+
+    <table class="table table-bordered">
+        <tr>
+            <th>Full Name</th>
+            <td>@Model.FullName</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td>@Model.EmailAddress</td>
+        </tr>
+        <tr>
+            <th>Job Title</th>
+            <td>@Model.JobTitle</td>
+        </tr>
+        <tr>
+            <th>Department</th>
+            <td>@Model.Department</td>
+        </tr>
+    </table>
+
+    <form asp-action="DeleteEmployee" method="post">
+
+        <input type="hidden" asp-for="Id" />
+
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-action="ViewEmployee" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
